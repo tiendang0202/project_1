@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        "allowJs": false,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "target": "es2022",
+        "module": "commonjs", 
+        "sourceMap": true,
+        "outDir": "./.tmp/build/",
+        "rootDir": "./",
+        "moduleResolution": "node", 
+        "declaration": true,
+        "strict": true,
+        "strictNullChecks": true,
+        "lib": [
+            "es2022",
+            "dom"
+        ]
+    },
+    "files": [
+        "./src/visual.ts",
+        "./src/settings.ts",
+        "./src/models.ts",
+        "./src/dataParser.ts",
+        "./src/renderer.ts"
+    ]
+}

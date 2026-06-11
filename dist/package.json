@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"tien.dang","email":"tien.dang@onemount.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/proMatrixV8D2E5C9A4B8F34E8A9B1D7C5E2A1B3D4F.pbiviz.json"
+			}
+		],
+		"visual": {"name":"proMatrixV8","displayName":"Pro Matrix V8","guid":"proMatrixV8D2E5C9A4B8F34E8A9B1D7C5E2A1B3D4F","visualClassName":"Visual","version":"1.0.0.0","description":"A high-performance Matrix visual cloning the default Power BI Matrix with enhanced Relationship Guard.","supportUrl":"https://github.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
